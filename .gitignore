@@ -1,0 +1,7 @@
+# Ignore local virtual environments if you use them
+.venv/
+venv/
+__pycache__/
+
+# Optional: Ignore raw data directories or spreadsheets
+*.csv
